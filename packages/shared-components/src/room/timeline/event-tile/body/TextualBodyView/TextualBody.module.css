@@ -41,6 +41,11 @@
     display: flex;
 }
 
+/* Let the body shrink below its content width so wide children (e.g. code blocks) scroll instead of overflowing. */
+.annotated > :first-child {
+    min-width: 0;
+}
+
 .annotatedInline {
     display: inline-flex;
 }

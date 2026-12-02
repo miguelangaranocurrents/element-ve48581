@@ -90,7 +90,8 @@ export function EditMessageComposerWrapper(props: IEditMessageComposerProps): JS
     );
 
     return (
-        <div>
+        // The tile shell clips overflow on body slot children; the autocomplete and formatting bar sit outside this box
+        <div style={{ overflow: "visible" }}>
             <MessageComposerUrlPreviewWrapper urlPreviewVm={vm} />
             {editor}
         </div>
